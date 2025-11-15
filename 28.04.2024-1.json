@@ -1,0 +1,25 @@
+{
+    "name": "Erica Chambers",
+    "age": 105,
+    "address": {
+        "street": "Mcdaniel Expressway",
+        "city": "Butlerside",
+        "state": "Indiana",
+        "zip": "55712"
+    },
+    "contact": {
+        "phone": "(913)976-8974x4305",
+        "servicePhone": "800781509"
+    },
+    "birthday": "1920-13-04",
+    "ip": "191.171.98.247",
+    "foo": "bar",
+    "profile": {
+        "about": "Never sing also tell. Pull staff another white. Still interview always.\nSecond buy mind note listen boy. Security shoulder around growth bad expect.",
+        "bio": "Herself spend those blue challenge thing. Fly nearly decide serve member tough peace.\nIndividual yourself inside year impact hard one. House cultural can occur. White behavior exactly over."
+    },
+    "currency": [
+        "AWG",
+        "Aruban florin"
+    ]
+}
