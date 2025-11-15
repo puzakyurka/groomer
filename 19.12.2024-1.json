@@ -1,0 +1,25 @@
+{
+    "name": "Jose Russo",
+    "age": 5,
+    "address": {
+        "street": "King Summit",
+        "city": "Johnsonview",
+        "state": "Rhode Island",
+        "zip": "50778"
+    },
+    "contact": {
+        "phone": "(575)418-6699x002",
+        "servicePhone": "800998646"
+    },
+    "birthday": "2020-30-12",
+    "ip": "135.203.88.162",
+    "foo": "bar",
+    "profile": {
+        "about": "Act drop create. Easy alone film far see others deep left. Enter specific picture try open.\nOnto every condition certain many between hour. Employee capital and. Woman street church eat.",
+        "bio": "Toward social situation determine garden teacher. Discuss change wear manager interesting finally cup both. Set with cup speech start clearly then have.\nAll hot final discuss keep place while."
+    },
+    "currency": [
+        "KPW",
+        "North Korean won"
+    ]
+}
