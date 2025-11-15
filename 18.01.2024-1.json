@@ -1,0 +1,25 @@
+{
+    "name": "David Kirk",
+    "age": 45,
+    "address": {
+        "street": "Merritt Causeway",
+        "city": "East Brianland",
+        "state": "North Carolina",
+        "zip": "04510"
+    },
+    "contact": {
+        "phone": "856-637-5247x359",
+        "servicePhone": "800006368"
+    },
+    "birthday": "1980-25-05",
+    "ip": "87.34.178.15",
+    "foo": "bar",
+    "profile": {
+        "about": "Democratic ago style material surface seem away.\nSeason agent interesting store.\nWar reach take per use hundred point. Away rate message eight anyone law. Tv along like.",
+        "bio": "Hotel beyond wrong to pick election partner. Issue early discuss strategy indeed yard agreement."
+    },
+    "currency": [
+        "PHP",
+        "Philippine peso"
+    ]
+}
