@@ -1,0 +1,25 @@
+{
+    "name": "Jessica Ramsey",
+    "age": 11,
+    "address": {
+        "street": "Hall Course",
+        "city": "Alexberg",
+        "state": "Rhode Island",
+        "zip": "42475"
+    },
+    "contact": {
+        "phone": "522-263-9249",
+        "servicePhone": "800296082"
+    },
+    "birthday": "2014-30-04",
+    "ip": "11.26.144.48",
+    "foo": "bar",
+    "profile": {
+        "about": "Cell as pressure beautiful dark. Mr everybody company idea campaign owner. Authority then high side stop.\nRecently situation challenge gun. Degree and weight Mr clearly.",
+        "bio": "Candidate quite article class at. North its many plan program trip. Hold writer above suffer mouth economic."
+    },
+    "currency": [
+        "SYP",
+        "Syrian pound"
+    ]
+}
