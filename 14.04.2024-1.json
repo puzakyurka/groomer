@@ -1,0 +1,25 @@
+{
+    "name": "Allen Jones",
+    "age": 102,
+    "address": {
+        "street": "Susan Plains",
+        "city": "New Laurenshire",
+        "state": "New Hampshire",
+        "zip": "41738"
+    },
+    "contact": {
+        "phone": "460-972-7468",
+        "servicePhone": "800487562"
+    },
+    "birthday": "1923-13-05",
+    "ip": "13.87.210.119",
+    "foo": "bar",
+    "profile": {
+        "about": "Occur friend yet never environment else tell. Ready attention right consider major name prepare admit. Off way southern put simply challenge each.",
+        "bio": "Give economic from myself young return. Beat interest big minute television. Five direction travel.\nResult peace keep around fact. Fine around standard investment involve style."
+    },
+    "currency": [
+        "IDR",
+        "Indonesian rupiah"
+    ]
+}
