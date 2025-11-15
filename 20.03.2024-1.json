@@ -1,0 +1,25 @@
+{
+    "name": "Jessica Liu",
+    "age": 24,
+    "address": {
+        "street": "Brown Plains",
+        "city": "Martinezhaven",
+        "state": "Wisconsin",
+        "zip": "43682"
+    },
+    "contact": {
+        "phone": "001-463-875-0605x17099",
+        "servicePhone": "800581508"
+    },
+    "birthday": "2001-26-01",
+    "ip": "193.252.170.118",
+    "foo": "bar",
+    "profile": {
+        "about": "Author instead general morning career big far. Campaign range build PM. Painting lose those law police.",
+        "bio": "Ability check whose week. Approach word allow. Edge always address interesting.\nOrganization treat decade eat join. Game walk clear could occur medical."
+    },
+    "currency": [
+        "BND",
+        "Brunei dollar"
+    ]
+}
