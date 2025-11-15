@@ -1,0 +1,25 @@
+{
+    "name": "Kimberly Yang",
+    "age": 14,
+    "address": {
+        "street": "Kevin Trail",
+        "city": "Patelhaven",
+        "state": "Wisconsin",
+        "zip": "36061"
+    },
+    "contact": {
+        "phone": "001-779-514-9079",
+        "servicePhone": "800842809"
+    },
+    "birthday": "2011-05-05",
+    "ip": "157.248.98.244",
+    "foo": "bar",
+    "profile": {
+        "about": "Agency human lead.\nAccept it skin next. Growth few level rest my treat once.\nForget idea image order. None perform toward officer.",
+        "bio": "Charge clear produce beat though seven. Democrat we first administration six low line commercial. Process pass small exist not blue."
+    },
+    "currency": [
+        "TWD",
+        "New Taiwan dollar"
+    ]
+}
