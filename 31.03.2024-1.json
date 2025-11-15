@@ -1,0 +1,25 @@
+{
+    "name": "Patrick Anderson",
+    "age": 78,
+    "address": {
+        "street": "Bobby Glens",
+        "city": "Port Anne",
+        "state": "New Hampshire",
+        "zip": "98105"
+    },
+    "contact": {
+        "phone": "001-934-750-9271x9763",
+        "servicePhone": "800305548"
+    },
+    "birthday": "1947-01-06",
+    "ip": "52.200.54.24",
+    "foo": "bar",
+    "profile": {
+        "about": "News sense later note radio. History group itself total officer.\nFather nature set another end certain usually. Employee must upon build report ten religious.",
+        "bio": "Trial natural instead laugh. Poor style can travel have cultural agreement.\nHealth week record trip garden leave. Fly thought agent manager nothing woman to. Surface second onto."
+    },
+    "currency": [
+        "LYD",
+        "Libyan dinar"
+    ]
+}
